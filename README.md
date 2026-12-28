@@ -161,9 +161,11 @@ I'm a **Computer Science student specializing in Cybersecurity**, at **Chennai I
   </tr>
   <tr>
     <td width="28%" valign="middle" align="center">
-      <h3>⛏️ Geology-Aware Mining Risk</h3>
+      <h3>⛏️ LithoRisk</h3>
       <h4>ML risk prediction for drilling</h4>
-      <img src="https://img.shields.io/badge/Team_Project-1E293B?style=for-the-badge" alt="Team project">
+      <a href="https://github.com/sudharshan1812/LithoRisk"><img src="https://img.shields.io/badge/View_Repository-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"></a>
+      <br><br>
+      <a href="https://lithorisk.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo"></a>
     </td>
     <td width="72%" valign="top">
       A three-person academic project that predicts drilling risk from both the rock type and the condition of the machine, because the same load can be harmless in soft rock and damaging in hard rock. Four models were compared for rock classification on about 147,000 well-log samples, and Random Forest reached 93.3% accuracy on a random test split. A calibrated XGBoost model estimates machine failure, and both results are combined into a LOW, MODERATE, HIGH, or CRITICAL risk level. It is a research prototype and has not been validated in the field.
