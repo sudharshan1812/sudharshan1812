@@ -16,17 +16,11 @@
 
 I'm a **Computer Science student specializing in Cybersecurity**, at **Chennai Institute Of Technology ,Chennai , India**. I build practical software, from secure applications to intelligent systems, and I care about getting the fundamentals right: clean code, solid data structures, and security designed in from the start.
 
- <p>
-  
 ### 🖥️ Terminal Portfolio
-
-<a href="https://sudharshan1812.github.io/sudharshan-term/"><img src="https://raw.githubusercontent.com/sudharshan1812/sudharshan-term/main/preview.jpg" alt="Terminal portfolio showing eight detection rules with their MITRE ATT&amp;CK techniques and test results" width="100%"></a>
 
 My portfolio is a working security terminal in the browser. It opens with my detection rules, mapped to MITRE ATT&amp;CK, and shows how they hold up against evasion. You can explore all nine projects, use tools such as `sha256`, `jwt` and `cidr`, or play a seven-flag CTF. Prefer clicking? Every section is in the menu.
 
-<a href="https://sudharshan1812.github.io/sudharshan-term/"><img src="https://img.shields.io/badge/Open_the_Terminal-2563EB?style=for-the-badge&logo=gnubash&logoColor=white" alt="Open the terminal"></a>
-<a href="https://github.com/sudharshan1812/sudharshan-term"><img src="https://img.shields.io/badge/View_Repository-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="View Repository"></a>
-</p>
+<a href="https://sudharshan1812.github.io/sudharshan-term/"><img src="https://sudharshan1812.github.io/sudharshan-term/open-terminal.svg" alt="Open my terminal portfolio" width="440"></a>
 
 **What I work on**
 
